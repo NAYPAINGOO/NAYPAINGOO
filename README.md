@@ -28,27 +28,36 @@
 
 ---
 
+
 ## About Me
 
-I'm a **Bachelor of Computer Science (Honours) student at Albukhary International University (AIU), School of Computing and Informatics**. I enjoy designing and developing practical applications, learning how systems work from frontend to backend, and exploring how AI can support useful products.
+I'm a final-year **Bachelor of Computer Science (Honours)** student at **Albukhary International University**, specialising in Data Science.
 
-Alongside software development, I value teaching, mentoring, teamwork, and community engagement. I have supported AI laboratory sessions, taught programming fundamentals, and contributed to student-led technology and community initiatives.
+I enjoy developing practical software solutions, exploring artificial intelligence, and continuously improving my technical skills through hands-on projects.
 
-- 🎓 Final-year Bachelor of Computer Science (Hons.) student
-- 💻 Interested in full-stack development and software engineering
-- 🤖 Exploring AI, machine learning, and intelligent applications
-- 🔐 Interested in cybersecurity and information security
-- 👨‍🏫 Enjoy teaching, mentoring, and helping others learn technology
-- 🎯 Preparing for internship opportunities and practical industry experience
+Beyond programming, I value collaboration, leadership, teaching, and sharing knowledge with others.
+
+- 🎓 Computer Science (Hons.) — Data Science
+- 💻 Interested in Software Engineering and Full-Stack Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 📊 Interested in Data Science and Data Analytics
+- 🔐 Exploring Cybersecurity and Information Security
+- 👨‍🏫 Experience in teaching and mentoring students
+- 🚀 Open to software development and technology opportunities
+
+
 
 ## Education
 
-**Albukhary International University — School of Computing and Informatics**  
-Bachelor of Computer Science (Honours)
+**Albukhary International University (AIU)**  
+Bachelor of Computer Science (Honours) — Data Science Specialisation
 
-- Academic snapshot: **CGPA 3.96 through Year 2, Semester 3**
-- Current studies include Cloud Computing, Internet of Things, Information Visualization, Vulnerability Assessment and Penetration Testing, and Final Year Project II.
-- Current-semester results are pending.
+| Academic Achievement | Result |
+|---|---|
+| CGPA | **3.96 / 4.00** |
+| Dean's List | **7 Consecutive Semesters** |
+| Scholarship | Yayasan Albukhary Full Scholarship |
+
 
 ## Technical Skills
 

@@ -98,6 +98,26 @@ Bachelor of Computer Science (Honours) — Data Science Specialisation
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 
+## GitHub Statistics
+
+<div align="center">
+
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api?username=NAYPAINGOO&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+  />
+
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=NAYPAINGOO&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  />
+
+  <br/>
+
+  <img
+    src="https://streak-stats.demolab.com?user=NAYPAINGOO&theme=tokyonight&hide_border=true"
+  />
+
+</div>
+
 ## Featured Projects
 
 ### [CampusFind AI](https://github.com/NAYPAINGOO/CampusFind-ai)

@@ -125,49 +125,89 @@ Bachelor of Computer Science (Honours) — Data Science Specialisation
 
 ## Featured Projects
 
-### [CampusFind AI](https://github.com/NAYPAINGOO/CampusFind-ai)
-A university lost-and-found platform for structured item reporting, discovery, matching, claims, and safer item recovery.
+### 1. [CampusFind AI](https://github.com/NAYPAINGOO/CampusFind-ai)
+**A Smarter Campus Lost-and-Found Experience**
 
-- Explainable matching using weighted item attributes, with optional semantic and image models.
-- User dashboards, notifications, saved alerts, claims, and administrative/security tools.
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Supabase, FastAPI, Python.
+A full-stack platform designed to help university communities report, discover, match, and recover lost belongings.
 
-### [CyberSentinel](https://github.com/NAYPAINGOO/CyberSentinel)
-A local cybersecurity learning lab that turns authentication, web, and network logs into explainable alerts and investigation records.
+- Explainable weighted matching with optional semantic and image-based models.
+- User dashboards, notifications, saved alerts, and claim management.
+- Administrative and security management tools.
 
-- Log parsing, deterministic detection rules, evidence timelines, and incident notes.
-- Local file collection and optional local Ollama-generated investigation drafts.
-- **Stack:** Python, Flask, SQLite, Docker, Ollama (optional).
-- Educational prototype; not a production SIEM or system-wide security sensor.
+**Technologies:** Next.js, React, TypeScript, Tailwind CSS, Supabase, FastAPI, Python.
 
-### [SkillSync AI](https://github.com/NAYPAINGOO/SkillSync-AI)
-A career-preparation MVP for students and internship seekers.
+---
 
-- Text-based PDF resume review, role-based career roadmaps, internship tracking, and mock interview practice.
-- Resume and interview feedback currently use transparent heuristics and curated rules; this is not a trained hiring model or an ATS assessment.
-- **Stack:** React, React Router, Vite, Tailwind CSS, Flask, Python, PyPDF2.
+### 2. [CyberSentinel](https://github.com/NAYPAINGOO/CyberSentinel)
+**Local Cybersecurity Monitoring & Investigation Lab**
 
-### [CineWave](https://github.com/NAYPAINGOO/CineWave)
-A responsive, multilingual movie and TV discovery interface.
+An educational cybersecurity application that transforms authentication, web, and network logs into explainable alerts and investigation records.
 
-- Localized catalogue browsing, discovery sections, media playback support, subtitles, and administration features.
-- Designed for licensed, public-domain, administrator-owned, or otherwise officially permitted media only.
-- **Stack:** Next.js, TypeScript, Tailwind CSS, Prisma, PostgreSQL, next-intl, HLS.js.
+- Log ingestion, parsing, and deterministic detection rules.
+- Evidence timelines, incident notes, and JSON reports.
+- Optional local AI-generated investigation drafts using Ollama.
 
-### [Hukum Linear — Interactive Mathematics Learning](https://github.com/NAYPAINGOO/hukum-linear-website)
-A Malay-language learning website for Form 4 Additional Mathematics.
+**Technologies:** Python, Flask, SQLite, Docker, Ollama.
 
-- Learning modules, educational games, quizzes, and a “Cikgu AI” learning assistant.
-- Gemini API support with an offline fallback mode.
-- **Stack:** React, Vite, Tailwind CSS, Express, Gemini API.
+---
 
-### [AIU Alumni Portal — Course Group Project](https://github.com/NAYPAINGOO/Project-based-Learning-Project)
-A PHP-based group-project prototype whose current public homepage presents an AIU alumni community portal.
+### 3. [SkillSync AI](https://github.com/NAYPAINGOO/SkillSync-AI)
+**Career Preparation Platform for Students**
 
-- Registration and login entry points.
-- Alumni events, jobs and internships, announcements, and networking sections.
-- **Stack:** PHP with web frontend assets.
-- See the repository README for project scope and setup details.
+A career-preparation MVP designed to help students improve their resumes, plan career development, track internships, and practise interviews.
+
+- Resume review for text-based PDF files.
+- Role-based career roadmaps and internship tracking.
+- Mock interview practice with rule-based feedback.
+
+**Technologies:** React, Vite, Tailwind CSS, Flask, Python, PyPDF2.
+
+*Note: Resume and interview evaluations use transparent heuristics and curated rules, not a trained hiring model.*
+
+---
+
+### 4. [MusicMate 2.0](https://github.com/NAYPAINGOO/MusicMate)
+**Personalised Music Preference & Recommendation System**
+
+A console-based music recommendation application developed using standard C (C99).
+
+- 40-song library with personalised recommendations.
+- Weighted preference scoring and feedback adjustments.
+- Song search, playlist management, and listening history.
+- Music statistics and persistent local data storage.
+
+**Technologies:** C, C99, GCC, File Handling, Data Structures, Sorting Algorithms.
+
+*Note: MusicMate manages music preferences and recommendations; it does not stream or play audio.*
+
+---
+
+### 5. [CineWave](https://github.com/NAYPAINGOO/CineWave)
+**Multilingual Movie & TV Discovery Platform**
+
+A responsive movie and television discovery interface supporting multilingual browsing and permitted media sources.
+
+- Movie and TV catalogue with localisation.
+- Watchlist, media player, and subtitle support.
+- Administrative dashboard and database integration.
+
+**Technologies:** Next.js, TypeScript, Tailwind CSS, Prisma, PostgreSQL, HLS.js.
+
+---
+
+### 6. [Hukum Linear](https://github.com/NAYPAINGOO/hukum-linear-website)
+**Interactive Mathematics Learning Platform**
+
+A Malay-language educational website designed for Form 4 Additional Mathematics students.
+
+- Interactive learning modules and educational games.
+- Quizzes, leaderboard, and learning activities.
+- Cikgu AI assistant with Gemini API and offline fallback.
+
+**Technologies:** React, Vite, Tailwind CSS, Express, Gemini API.
+
+---
+
 
 ## Current Work
 

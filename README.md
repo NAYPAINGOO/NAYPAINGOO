@@ -1,13 +1,30 @@
+
 <div align="center">
-  <img src="./assets/profile-banner.png" alt="Nay Paing Oo — technology and software development banner" width="100%" />
+
+  <img src="./assets/profile-banner.png" width="100%" alt="Nay Paing Oo - Developer Portfolio" />
+
   <h1>Hi, I'm Nay Paing Oo 👋</h1>
-  <h3>Final-year Computer Science Student | Full-Stack Developer | AI/ML & Cybersecurity Enthusiast</h3>
-  <p><em>Building practical software, exploring emerging technologies, and sharing knowledge.</em></p>
-  <a href="https://github.com/NAYPAINGOO">
-    <img src="https://img.shields.io/badge/GitHub-NAYPAINGOO-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=NAYPAINGOO&style=for-the-badge&color=2563EB" alt="Profile views" />
+
+  <h3>Computer Science | Software Development | Applied AI & Data Science</h3>
+
+  <p>
+    I enjoy building practical software applications,
+    exploring intelligent technologies, and solving
+    real-world problems through technology.
+  </p>
+
+  <p>
+    <a href="https://github.com/NAYPAINGOO">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+    <a href="https://www.linkedin.com/in/nay-paing-oo-4104232a8/">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=NAYPAINGOO&style=for-the-badge&color=0EA5E9" />
+  </p>
+
 </div>
+
 
 ---
 
